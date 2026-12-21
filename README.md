@@ -1,12 +1,20 @@
 # OpenRouter
 
 <p align="center">
-  <img src="assets/openrouter-architecture.svg" alt="OpenRouter Architecture" width="720"/>
+  <img src="assets/openrouter-logo.svg" alt="OpenRouter Logo" width="200"/>
 </p>
 
-## 🌟 درباره OpenRouter
+<p align="center">
+  <a href="https://openrouter.ai">وب‌سایت رسمی</a> •
+  <a href="https://openrouter.ai/models">فهرست مدل‌ها</a> •
+  <a href="https://openrouter.ai/docs">مستندات</a>
+</p>
 
-OpenRouter یک پلتفرم جامع برای دسترسی به مدل‌های مختلف هوش مصنوعی (LLM) است که اجازه می‌دهد از طریق یک API واحد، به صدها مدل مختلف دسترسی داشته باشید.
+---
+
+## 🌟 معرفی OpenRouter
+
+OpenRouter یک پلتفرم جامع برای دسترسی به مدل‌های مختلف هوش مصنوعی (LLM) است. با یک API واحد، می‌توانید به صدها مدل از ارائه‌دهندگان مختلف دسترسی داشته باشید و نیاز به ثبت‌نام مجزا در هر پلتفرم نداشته باشید.
 
 ### ✨ ویژگی‌های کلیدی
 
@@ -18,47 +26,66 @@ OpenRouter یک پلتفرم جامع برای دسترسی به مدل‌های
 | 🆓 مدل‌های رایگان | دسترسی به مدل‌های رایگان با پسوند `:free` |
 | 📊 ردیابی مصرف | آمار دقیق از میزان استفاده و هزینه هر مدل |
 
+<p align="center">
+  <img src="assets/openrouter-architecture.svg" alt="OpenRouter Architecture" width="720"/>
+</p>
+
 ### 🚀 شروع سریع
+
+برای استفاده از OpenRouter، API Key خود را از [openrouter.ai/keys](https://openrouter.ai/keys) بگیرید و در کد خود استفاده کنید:
 
 ```python
 from openai import OpenAI
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key="sk-or-v1-...",  # از openrouter.ai/keys بگیرید
+    api_key="sk-or-v1-...",  # کلید API از OpenRouter
 )
 
 response = client.chat.completions.create(
-    model="anthropic/claude-sonnet-4",
+    model="z-ai/glm-5.3:free",
     messages=[{"role": "user", "content": "سلام! تو کی هستی؟"}]
 )
 
 print(response.choices[0].message.content)
 ```
 
-### 💰 دسته‌های قیمت
+### 📦 مدل‌های رایگان پیشنهادی
+
+این مدل‌ها را می‌توانید با minimizing هزینه در mão بگیرید:
+
+| شناسه مدل | ویژگی |
+|-----------|-------|
+| `z-ai/glm-5.3:free` | کانتکست ۱ میلیون توکن، پشتیبانی از ابزار، میانگین سرعت بالا |
+| `meta-llama/llama-3.3-70b-instruct:free` | مدل متن‌باز قوی متا، مناسبی برای 장난‌ها |
+| `google/gemini-2.0-flash-exp:free` | سرعت بالا و کانتکست بزرگ، مناسبی برای کارهای سریع |
+
+> **نکته مهم:** مدل‌های رایگان بدون حداقل اعتبار ۱۰ دلار، سقف ۵۰ درخواست در روز دارند.
 
 <p align="center">
   <img src="assets/openrouter-pricing.svg" alt="OpenRouter Pricing" width="720"/>
 </p>
 
-### 📦 چند مدل رایگان پیشنهادی
+### 💰 دسته‌های قیمت
 
-| شناسه مدل | ویژگی |
-|-----------|-------|
-| `z-ai/glm-5.3:free` | کانتکست ۱ میلیون توکن، پشتیبانی ابزار |
-| `meta-llama/llama-3.3-70b-instruct:free` | مدل متن‌باز قوی متا |
-| `google/gemini-2.0-flash-exp:free` | سرعت بالا و کانتکست بزرگ |
-
-> **نکته**: مدل‌های رایگان بدون حداقل اعتبار ۱۰ دلار، سقف ۵۰ درخواست در روز دارند.
+- **رایگان (`:free`)**: ۵۰ درخواست در روز (بدون اعتبار minimum)، برای تست و آزمایش
+- **پرداختی**: همان قیمت ارائه‌دهنده، بدون کارمزد اضافی
+- **خواندن کش**: حدود ۱۰٪ قیمت ورودی، برای پرامپت‌های تکراری
 
 ### 🔗 منابع مفید
 
 - [وب‌سایت رسمی](https://openrouter.ai)
 - [مستندات](https://openrouter.ai/docs)
 - [فهرست مدل‌ها](https://openrouter.ai/models)
-- [تنظیمات حریم خصوصی و allowed providers](https://openrouter.ai/settings/privacy)
+- [تنظیمات provided providers](https://openrouter.ai/settings/privacy)
+- [API Key management](https://openrouter.ai/keys)
 
 ---
 
-<p align="center"><sub>ساخته‌شده توسط <a href="https://rainbow-chorus.3b.dev">3B</a> 🤖</sub></p>
+<p align="center">
+  <sub>ساخته‌شده توسط <strong>3B</strong> 🤖 | نوشته‌شده با <strong>GLM</strong> 🧠</sub>
+</p>
+
+<p align="center">
+  <sub>آخرین بروزرسانی: ۲۱ آذر ۱۴۰۵</sub>
+</p>
