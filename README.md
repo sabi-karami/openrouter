@@ -52,13 +52,13 @@ print(response.choices[0].message.content)
 
 ### 📦 مدل‌های رایگان پیشنهادی
 
-این مدل‌ها را می‌توانید با minimizing هزینه در mão بگیرید:
+این مدل‌ها را می‌توانید بدون هزینه استفاده کنید:
 
 | شناسه مدل | ویژگی |
 |-----------|-------|
-| `z-ai/glm-5.3:free` | کانتکست ۱ میلیون توکن، پشتیبانی از ابزار، میانگین سرعت بالا |
-| `meta-llama/llama-3.3-70b-instruct:free` | مدل متن‌باز قوی متا، مناسبی برای 장난‌ها |
-| `google/gemini-2.0-flash-exp:free` | سرعت بالا و کانتکست بزرگ، مناسبی برای کارهای سریع |
+| `z-ai/glm-5.3:free` | کانتکست ۱ میلیون توکن، پشتیبانی از ابزار، سرعت بالا |
+| `meta-llama/llama-3.3-70b-instruct:free` | مدل متن‌باز قوی متا، مناسب برای کارهای عمومی |
+| `google/gemini-2.0-flash-exp:free` | سرعت بالا و کانتکست بزرگ، مناسب برای کارهای سریع |
 
 > **نکته مهم:** مدل‌های رایگان بدون حداقل اعتبار ۱۰ دلار، سقف ۵۰ درخواست در روز دارند.
 
@@ -68,7 +68,7 @@ print(response.choices[0].message.content)
 
 ### 💰 دسته‌های قیمت
 
-- **رایگان (`:free`)**: ۵۰ درخواست در روز (بدون اعتبار minimum)، برای تست و آزمایش
+- **رایگان (`:free`)**: ۵۰ درخواست در روز (بدون حداقل اعتبار)، برای تست و آزمایش
 - **پرداختی**: همان قیمت ارائه‌دهنده، بدون کارمزد اضافی
 - **خواندن کش**: حدود ۱۰٪ قیمت ورودی، برای پرامپت‌های تکراری
 
@@ -77,15 +77,15 @@ print(response.choices[0].message.content)
 - [وب‌سایت رسمی](https://openrouter.ai)
 - [مستندات](https://openrouter.ai/docs)
 - [فهرست مدل‌ها](https://openrouter.ai/models)
-- [تنظیمات provided providers](https://openrouter.ai/settings/privacy)
-- [API Key management](https://openrouter.ai/keys)
+- [تنظیمات allowed providers](https://openrouter.ai/settings/privacy)
+- [مدیریت کلیدهای API](https://openrouter.ai/keys)
 
 ---
 
 <p align="center">
-  <sub>ساخته‌شده توسط <strong>3B</strong> 🤖 | نوشته‌شده با <strong>GLM</strong> 🧠</sub>
+  <sub>ساخته‌شده توسط <strong>3B</strong> 🤖</sub>
 </p>
 
 <p align="center">
-  <sub>آخرین بروزرسانی: ۲۱ آذر ۱۴۰۵</sub>
+  <sub>آخرین بروزرسانی: ۳۰ آذر ۱۴۰۵</sub>
 </p>
